@@ -6,13 +6,13 @@ const Education = () => {
         <div className="max-w-3xl mx-auto space-y-6">
 
           <div className="bg-gray-800 p-6 rounded-xl shadow-md">
-            <h4 className="text-xl font-semibold">Bachelor of Technology in Computer Science | CGPA : 7.3/10</h4>
-            <p className="text-gray-400">M.D University • 2020 – 2024</p>
+            <h4 className="text-xl font-semibold">MBA in Digital Marketing & IT </h4>
+            <p className="text-gray-400">Chandigarh University(Online)• 2024-2026</p>
           </div>
 
           <div className="bg-gray-800 p-6 rounded-xl shadow-md">
-            <h4 className="text-xl font-semibold">MBA in Digital Marketing & IT (Pursuing) | SGPA : 8.4/10 (1st sem)</h4>
-            <p className="text-gray-400">Chandigarh University(Online learning)• 2024-Present</p>
+            <h4 className="text-xl font-semibold">Bachelor of Technology in Computer Science | CGPA : 7.3/10</h4>
+            <p className="text-gray-400">M.D University • 2020 – 2024</p>
           </div>
           <div className="bg-gray-800 p-6 rounded-xl shadow-md">
             <h4 className="text-xl font-semibold">Class 12th | CGPA : 8/10</h4>
