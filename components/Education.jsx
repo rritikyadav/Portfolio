@@ -6,7 +6,7 @@ const Education = () => {
         <div className="max-w-3xl mx-auto space-y-6">
 
           <div className="bg-gray-800 p-6 rounded-xl shadow-md">
-            <h4 className="text-xl font-semibold">MBA in Digital Marketing & IT </h4>
+            <h4 className="text-xl font-semibold">MBA in IT & Digial Marketing </h4>
             <p className="text-gray-400">Chandigarh University(Online)• 2024-2026</p>
           </div>
 
